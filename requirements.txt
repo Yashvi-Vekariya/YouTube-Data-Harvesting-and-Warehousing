@@ -1,0 +1,31 @@
+# YouTube Data Harvesting and Warehousing - Requirements
+# Core dependencies
+streamlit>=1.28.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Google APIs
+google-api-python-client>=2.100.0
+google-auth>=2.20.0
+google-auth-oauthlib>=1.0.0
+google-auth-httplib2>=0.1.0
+
+# Database connections
+pymongo>=4.5.0
+psycopg2-binary>=2.9.7
+
+# Data visualization
+plotly>=5.15.0
+
+# Streamlit components
+streamlit-option-menu>=0.3.6
+extra-streamlit-components>=0.1.60
+
+# Utilities
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# Development and testing (optional)
+pytest>=7.4.0
+black>=23.7.0
+flake8>=6.0.0
